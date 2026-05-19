@@ -1,0 +1,28 @@
+family,params,n,m,algorithm,cut_value,runtime_sec,flips,iters
+erdos_renyi,"{'n': 50, 'p': 0.1}",50,130,local_search,93.0,0.0011868749279528856,14,15
+erdos_renyi,"{'n': 50, 'p': 0.3}",50,363,local_search,224.0,0.001725291833281517,10,11
+erdos_renyi,"{'n': 50, 'p': 0.5}",50,627,local_search,369.0,0.003603916149586439,14,15
+erdos_renyi,"{'n': 100, 'p': 0.1}",100,499,local_search,343.0,0.007943625096231699,34,35
+erdos_renyi,"{'n': 100, 'p': 0.3}",100,1485,local_search,889.0,0.018224542029201984,32,33
+erdos_renyi,"{'n': 100, 'p': 0.5}",100,2506,local_search,1411.0,0.03237699996680021,36,37
+erdos_renyi,"{'n': 200, 'p': 0.1}",200,1959,local_search,1245.0,0.048671416006982327,61,62
+erdos_renyi,"{'n': 200, 'p': 0.3}",200,5979,local_search,3411.0,0.13940804195590317,66,67
+erdos_renyi,"{'n': 200, 'p': 0.5}",200,10131,local_search,5538.0,0.2299912089947611,67,68
+random_regular,"{'n': 50, 'd': 3}",50,75,local_search,63.0,0.0008734588045626879,14,15
+random_regular,"{'n': 50, 'd': 5}",50,125,local_search,92.0,0.0007522909436374903,9,10
+random_regular,"{'n': 50, 'd': 10}",50,250,local_search,164.0,0.0016577078495174646,13,14
+random_regular,"{'n': 100, 'd': 3}",100,150,local_search,127.0,0.0038049169816076756,34,35
+random_regular,"{'n': 100, 'd': 5}",100,250,local_search,199.0,0.006033959100022912,42,43
+random_regular,"{'n': 100, 'd': 10}",100,500,local_search,336.0,0.005480458028614521,23,24
+random_regular,"{'n': 200, 'd': 3}",200,300,local_search,248.0,0.01368483412079513,63,64
+random_regular,"{'n': 200, 'd': 5}",200,500,local_search,398.0,0.024185040965676308,85,86
+random_regular,"{'n': 200, 'd': 10}",200,1000,local_search,690.0,0.02630912489257753,55,56
+planted_partition,"{'total_n': 50, 'communities': 2, 'nodes_per_community': 25, 'p_in': 0.1, 'p_out': 0.5}",50,618,local_search,368.0,0.003626208985224366,14,15
+planted_partition,"{'total_n': 50, 'communities': 2, 'nodes_per_community': 25, 'p_in': 0.2, 'p_out': 0.6}",50,725,local_search,418.0,0.003570250002667308,12,13
+planted_partition,"{'total_n': 50, 'communities': 2, 'nodes_per_community': 25, 'p_in': 0.3, 'p_out': 0.7}",50,866,local_search,482.0,0.003581250086426735,10,11
+planted_partition,"{'total_n': 100, 'communities': 2, 'nodes_per_community': 50, 'p_in': 0.1, 'p_out': 0.5}",100,2455,local_search,1403.0,0.02755224984139204,31,32
+planted_partition,"{'total_n': 100, 'communities': 2, 'nodes_per_community': 50, 'p_in': 0.2, 'p_out': 0.6}",100,2933,local_search,1618.0,0.03336037485860288,32,33
+planted_partition,"{'total_n': 100, 'communities': 2, 'nodes_per_community': 50, 'p_in': 0.3, 'p_out': 0.7}",100,3480,local_search,1917.0,0.04258454102091491,35,36
+planted_partition,"{'total_n': 200, 'communities': 2, 'nodes_per_community': 100, 'p_in': 0.1, 'p_out': 0.5}",200,9856,local_search,5391.0,0.21968887490220368,66,67
+planted_partition,"{'total_n': 200, 'communities': 2, 'nodes_per_community': 100, 'p_in': 0.2, 'p_out': 0.6}",200,12003,local_search,6436.0,0.27162720798514783,67,68
+planted_partition,"{'total_n': 200, 'communities': 2, 'nodes_per_community': 100, 'p_in': 0.3, 'p_out': 0.7}",200,13987,local_search,7452.0,0.331891915993765,71,72
